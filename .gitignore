@@ -1,0 +1,13 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Environment variables & API keys
+.env
+*.env
+
+# Python / Node / n8n local data (if added later)
+venv/
+__pycache__/
+node_modules/
+.n8n/
